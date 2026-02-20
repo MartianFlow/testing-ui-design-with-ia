@@ -1,0 +1,59 @@
+<div class="page">
+  <div class="title">Archivos</div>
+
+  <div class="slots">
+    @for (slot of expectedFiles; track slot.key) {
+      <div class="slot">
+        <div class="slot-title">{{ slot.label }}</div>
+        <div class="slot-desc">{{ slot.desc }}</div>
+        @if (getExistingFile(slot.name); as existing) {
+          <div class="file-info">
+            <span>{{ slot.name }}</span>
+            <button class="delete-btn" (click)="deleteFile(slot.name)">Quitar</button>
+          </div>
+        } @else {
+          <app-file-uploader
+            [accept]="slot.accept"
+            [label]="'Subir ' + slot.label"
+            (fileSelected)="uploadFile($event)"
+          />
+        }
+      </div>
+    }
+  </div>
+
+  <div class="section">
+    <div class="section-title">Todos los archivos en cargados</div>
+    @if (files().length === 0) {
+      <div class="empty">No se encontraron archivos</div>
+    } @else {
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Tama&ntilde;o</th>
+            <th>Modificado</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (f of files(); track f.name) {
+            <tr>
+              <td>{{ f.name }}</td>
+              <td>{{ (f.size / 1024).toFixed(1) }} KB</td>
+              <td>{{ f.modified | date:'short' }}</td>
+              <td>
+                <button class="delete-btn" (click)="deleteFile(f.name)">Eliminar</button>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    }
+  </div>
+
+  <div class="section">
+    <div class="section-title">Subir Archivo Adicional</div>
+    <app-file-uploader (fileSelected)="uploadFile($event)" />
+  </div>
+</div>

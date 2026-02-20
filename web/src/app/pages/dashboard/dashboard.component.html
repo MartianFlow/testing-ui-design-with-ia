@@ -1,0 +1,31 @@
+<div class="page">
+  <div class="welcome">Dashboard UI Testing</div>
+  <div class="sub">Resumen de uso y configuraci&oacute;n del framework</div>
+
+  <div class="grid">
+    <div class="stat">
+      <div class="stat-label">Reportes Generados</div>
+      <div class="stat-value">{{ reportCount() }}</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Archivos Gestionados</div>
+      <div class="stat-value">{{ assetCount() }}</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Motor IA</div>
+      <div class="stat-value small">{{ engine() }}</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Modo de Revisi&oacute;n</div>
+      <div class="stat-value small">{{ comparisonMode() }}</div>
+    </div>
+  </div>
+
+  <div class="section-title">Acciones R&aacute;pidas</div>
+  <div class="quick-actions">
+    <button class="action primary" (click)="navigate('audit')">Iniciar Test UI</button>
+    <button class="action secondary" (click)="navigate('assets')">Gestionar Archivos</button>
+    <button class="action secondary" (click)="navigate('reports')">Ver Reportes</button>
+    <button class="action secondary" (click)="navigate('settings')">Configuraci&oacute;n</button>
+  </div>
+</div>

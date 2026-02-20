@@ -1,0 +1,63 @@
+flowchart TB
+    Start(["📍 Necesidad: Automatizacion Para pruebas de UI/UX para implementaciones FrontEnd basados en un Design System"]) --> Init["Lanzamiento de Motor de Inspección"]
+    Init --> Discovery["Fase de Descubrimiento: Navegación y Captura"]
+    Discovery --> BusinessGoal{{"¿Cuál es el objetivo de negocio?"}}
+
+    %% --- VALOR 1: FIDELIDAD VISUAL ---
+    subgraph Path_Visual ["1. Comparacion Visual"]
+        V_Analysis["Detección de Desviaciones FIGMA vs UI Implementada<br/> (Pixel-Perfect)"]
+        V_Insight["Análisis IA: Impacto en la <br/> Percepción del Usuario y recomendaciones para mejorar la UI"]
+        V_Outcome["Certificación de <br/> Fidelidad Visual"]
+    end
+
+    %% --- VALOR 2: CUMPLIMIENTO DE ESPECIFICACIONES ---
+    subgraph Path_Figma ["2. Comparacion Figma"]
+        F_Sync["Validación de Spec <br/> (Figma)"]
+        F_Logic["Resolución de <br/> Conflictos"]
+        F_IA["IA: Guía de Corrección <br/> para Devs"]
+        F_Outcome["Reducción de <br/> Deuda Técnica"]
+    end
+
+    %% --- VALOR 3: CONSISTENCIA DE MARCA ---
+    subgraph Path_DS ["3. Comparacion DS"]
+        D_Audit["Auditoría Normativa <br/> de Tokens de Marca"]
+        D_IA["IA: Detección de <br/> Inconsistencias"]
+        D_Outcome["Aseguramiento de <br/> Consistencia"]
+    end
+
+    BusinessGoal -- "Fidelidad Visual" --> Path_Visual
+    BusinessGoal -- "Sincronización" --> Path_Figma
+    BusinessGoal -- "Consistencia Marca" --> Path_DS
+
+    V_Outcome --> Delivery["Entrega de Valor: Reporte <br/> Ejecutivo de Hallazgos"]
+    F_Outcome --> Delivery
+    D_Outcome --> Delivery
+
+    Delivery --> End(["🏁 Resultado: Producto Digital Optimizado"])
+
+    %% Estética y Estilos Premium (Dark Mode Optimized)
+    style BusinessGoal fill:#1a237e,color:#fff,stroke-width:4px
+    style Start fill:#2e7d32,color:#fff,stroke-width:2px
+    style End fill:#c62828,color:#fff,stroke-width:2px
+    
+    %% Colores de Subgraph con transparencia para evitar solapamiento visual
+    style Path_Visual fill:#2e3a23,stroke:#558b2f,stroke-width:2px,color:#fff
+    style Path_Figma fill:#1a2a3a,stroke:#1565c0,stroke-width:2px,color:#fff
+    style Path_DS fill:#3a2a1a,stroke:#f9a825,stroke-width:2px,color:#fff
+
+    style V_Analysis fill:#1b1b1b,color:#fff,stroke:#558b2f
+    style V_Insight fill:#1b1b1b,color:#fff,stroke:#558b2f
+    style V_Outcome font-weight:bold,fill:#558b2f,color:#fff
+    
+    style F_Sync fill:#1b1b1b,color:#fff,stroke:#1565c0
+    style F_Logic fill:#1b1b1b,color:#fff,stroke:#1565c0
+    style F_IA fill:#1b1b1b,color:#fff,stroke:#1565c0
+    style F_Outcome font-weight:bold,fill:#1565c0,color:#fff
+    
+    style D_Audit fill:#1b1b1b,color:#fff,stroke:#f9a825
+    style D_IA fill:#1b1b1b,color:#fff,stroke:#f9a825
+    style D_Outcome font-weight:bold,fill:#f9a825,color:#fff
+    
+    style Delivery fill:#4a148c,stroke:#ab47bc,stroke-width:3px,color:#fff
+    style Init fill:#333,color:#fff
+    style Discovery fill:#333,color:#fff

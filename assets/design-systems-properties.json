@@ -1,0 +1,212 @@
+{
+  "design_system": {
+    "name": "Sherpa Design System",
+    "owner": "Banco de Bogotá",
+    "version_year": "2026",
+    "base_unit_px": 8,
+    "description": "Tokens de diseño extraídos de la documentación oficial de Sherpa."
+  },
+  "tokens": {
+    "colors": {
+      "palette": {
+        "midnight": [
+          { "token": "--sp-midnight-900", "hex": "#00317E", "usage": "Hover en botones, links e ilustraciones" },
+          { "token": "--sp-midnight-800", "hex": "#0043A9", "usage": "Color interactivo principal (textos, bordes, backgrounds)" },
+          { "token": "--sp-midnight-700", "hex": "#1054B7", "usage": "Backgrounds de elementos no interactivos" },
+          { "token": "--sp-midnight-600", "hex": "#4D86D4", "usage": "Borde del estado focus" },
+          { "token": "--sp-midnight-400", "hex": "#94BAE9" },
+          { "token": "--sp-midnight-300", "hex": "#B0CDF1", "usage": "Background pressed" },
+          { "token": "--sp-midnight-200", "hex": "#D4E5F8", "usage": "Background hover en componentes de fondo blanco" },
+          { "token": "--sp-midnight-50", "hex": "#F6FAFF", "usage": "Backgrounds de la interfaz general" }
+        ],
+        "carbon": [
+          { "token": "--sp-carbon-900", "hex": "#000000", "usage": "Texto primario, títulos" },
+          { "token": "--sp-carbon-800", "hex": "#444444", "usage": "Texto secundario, párrafos, labels" },
+          { "token": "--sp-carbon-700", "hex": "#666666", "usage": "Hover en bordes" },
+          { "token": "--sp-carbon-600", "hex": "#808080", "usage": "Texto inactivo, placeholders" },
+          { "token": "--sp-carbon-400", "hex": "#B3B3B3", "usage": "Background activo deshabilitado, bordes inputs" },
+          { "token": "--sp-carbon-300", "hex": "#CCCCCC", "usage": "Bordes componentes robustos" },
+          { "token": "--sp-carbon-200", "hex": "#E6E6E6", "usage": "Backgrounds inactivos" },
+          { "token": "--sp-carbon-50", "hex": "#F2F2F2", "usage": "Backgrounds generales" }
+        ],
+        "semantic": {
+          "success": [
+            { "token": "--sp-success-900", "hex": "#105C00" },
+            { "token": "--sp-success-800", "hex": "#198500", "usage": "Textos de apoyo exitosos" },
+            { "token": "--sp-success-500", "hex": "#95E077" },
+            { "token": "--sp-success-100", "hex": "#ECFFE2" }
+          ],
+          "warning": [
+            { "token": "--sp-warning-900", "hex": "#773E00" },
+            { "token": "--sp-warning-800", "hex": "#B15C00", "usage": "Textos de apoyo alarma/alerta" },
+            { "token": "--sp-warning-500", "hex": "#ECC192" },
+            { "token": "--sp-warning-100", "hex": "#FFF0E0" }
+          ],
+          "error": [
+            { "token": "--sp-error-900", "hex": "#940700" },
+            { "token": "--sp-error-800", "hex": "#C94740", "usage": "Textos de apoyo fallidos" },
+            { "token": "--sp-error-500", "hex": "#EDA4A1" },
+            { "token": "--sp-error-100", "hex": "#FFE7E6" }
+          ],
+          "info": [
+            { "token": "--sp-info-900", "hex": "#004F99" },
+            { "token": "--sp-info-800", "hex": "#2076C2" },
+            { "token": "--sp-info-500", "hex": "#9AC7EB" },
+            { "token": "--sp-info-100", "hex": "#EDF7FF" }
+          ]
+        },
+        "extended": {
+          "khaki": [
+             {"token": "--sp-khaki-900", "hex": "#505129"},
+             {"token": "--sp-khaki-800", "hex": "#71733A"},
+             {"token": "--sp-khaki-500", "hex": "#ADB063"},
+             {"token": "--sp-khaki-200", "hex": "#D1D2A7"}
+          ],
+          "bluey": [
+             {"token": "--sp-bluey-900", "hex": "#35626E"},
+             {"token": "--sp-bluey-800", "hex": "#427A8A"},
+             {"token": "--sp-bluey-500", "hex": "#7CB1C0"},
+             {"token": "--sp-bluey-200", "hex": "#C1DAE1"}
+          ],
+          "mustard": [
+             {"token": "--sp-mustard-900", "hex": "#664E00"},
+             {"token": "--sp-mustard-800", "hex": "#8F6E00"},
+             {"token": "--sp-mustard-500", "hex": "#FFD64F"},
+             {"token": "--sp-mustard-200", "hex": "#FFEDB2"}
+          ],
+          "peach": [
+             {"token": "--sp-peach-900", "hex": "#8C3408"},
+             {"token": "--sp-peach-800", "hex": "#F58147"},
+             {"token": "--sp-peach-500", "hex": "#F58147"},
+             {"token": "--sp-peach-200", "hex": "#F9B999"}
+          ],
+          "rose": [
+             {"token": "--sp-rose-900", "hex": "#A81023"},
+             {"token": "--sp-rose-800", "hex": "#D6142C"},
+             {"token": "--sp-rose-500", "hex": "#F48F9C"},
+             {"token": "--sp-rose-200", "hex": "#F9C0C7"}
+          ],
+          "mauve": [
+             {"token": "--sp-mauve-900", "hex": "#763D59"},
+             {"token": "--sp-mauve-800", "hex": "#9B5075"},
+             {"token": "--sp-mauve-500", "hex": "#D4ACC0"},
+             {"token": "--sp-mauve-200", "hex": "#E5CDD9"}
+          ]
+        },
+        "brand": {
+          "primary": { "token": "--sp-bluebrand-800", "hex": "#0043A9" },
+          "secondary": { "token": "--sp-yellowbrand-800", "hex": "#F9B818" },
+          "tertiary": { "token": "--sp-redbrand-900", "hex": "#EC3030" },
+          "nato": { "token": "--sp-nato-800", "hex": "#112A3B", "usage": "Segmento Afluente" },
+          "gray": { "token": "--sp-gray-800", "hex": "#BABABA", "usage": "Segmento Preferente" },
+          "premium": { "token": "--sp-carbon-900", "hex": "#000000", "usage": "Segmento Premium" }
+        }
+      },
+      "semantic_mapping": {
+        "text_primary": "carbon-900",
+        "text_secondary": "carbon-800",
+        "text_inactive": "carbon-600",
+        "text_interactive": "midnight-800",
+        "text_error": "error-800",
+        "text_success": "success-800",
+        "text_alert": "warning-800"
+      }
+    },
+    "typography": {
+      "families": {
+        "corporate": "Kiffo BDB",
+        "product": "Roboto"
+      },
+      "scale_definitions": {
+        "h1": { "desktop": "56px", "tablet": "48px", "mobile": "40px" },
+        "h2": { "desktop": "48px", "tablet": "48px", "mobile": "40px" },
+        "h3": { "desktop": "40px", "tablet": "40px", "mobile": "32px" },
+        "h4": { "desktop": "32px", "tablet": "32px", "mobile": "24px" },
+        "h5": { "desktop": "24px", "tablet": "24px", "mobile": "24px" },
+        "h6": { "desktop": "20px", "tablet": "20px", "mobile": "20px" },
+        "h7": { "desktop": "18px", "tablet": "18px", "mobile": "18px" },
+        "h8": { "desktop": "16px", "tablet": "16px", "mobile": "16px" }
+      },
+      "content_guidelines": {
+        "line_length_characters": "60-100"
+      }
+    },
+    "spacing": {
+      "scale": [
+        { "token": "--sp-spacing-0", "px": "0px", "rem": "0.0" },
+        { "token": "--sp-spacing-1", "px": "4px", "rem": "0.25" },
+        { "token": "--sp-spacing-2", "px": "8px", "rem": "0.5" },
+        { "token": "--sp-spacing-3", "px": "12px", "rem": "0.75" },
+        { "token": "--sp-spacing-4", "px": "16px", "rem": "1" },
+        { "token": "--sp-spacing-5", "px": "20px", "rem": "1.25" },
+        { "token": "--sp-spacing-6", "px": "24px", "rem": "1.5" },
+        { "token": "--sp-spacing-7", "px": "32px", "rem": "2" },
+        { "token": "--sp-spacing-8", "px": "40px", "rem": "2.5" },
+        { "token": "--sp-spacing-9", "px": "48px", "rem": "3" },
+        { "token": "--sp-spacing-10", "px": "56px", "rem": "3.5" },
+        { "token": "--sp-spacing-11", "px": "80px", "rem": "5" },
+        { "token": "--sp-spacing-12", "px": "120px", "rem": "7.5" },
+        { "token": "--sp-spacing-13", "px": "160px", "rem": "10" }
+      ],
+      "common_uses": {
+        "button_gap": "16px",
+        "input_block_gap": "32px"
+      }
+    },
+    "borders": {
+      "radius": [
+        { "token": "--sp-border-radius-0", "value": "0px" },
+        { "token": "--sp-border-radius-1", "value": "4px" },
+        { "token": "--sp-border-radius-2", "value": "8px" },
+        { "token": "--sp-border-radius-3", "value": "12px" },
+        { "token": "--sp-border-radius-4", "value": "16px" },
+        { "token": "--sp-border-radius-5", "value": "20px" },
+        { "token": "--sp-border-radius-6", "value": "24px" },
+        { "token": "--sp-border-radius-7", "value": "32px" },
+        { "token": "--sp-border-radius-8", "value": "40px" }
+      ],
+      "width": [
+        { "token": "--sp-border-width-1", "value": "1px" },
+        { "token": "--sp-border-width-2", "value": "2px" },
+        { "token": "--sp-border-width-3", "value": "4px" }
+      ]
+    },
+    "grid": {
+      "base_unit": "8px",
+      "breakpoints": {
+        "mobile": {
+          "range": "0-599px",
+          "code": "XS",
+          "columns": 4,
+          "gutter": "16px",
+          "margin": "16px",
+          "container_max_width": "100%"
+        },
+        "tablet_sm": {
+          "range": "600-767px",
+          "code": "SM",
+          "columns": 8,
+          "gutter": "24px",
+          "margin": "24px",
+          "container_max_width": "552px"
+        },
+        "tablet_md": {
+          "range": "768-1024px",
+          "code": "MD",
+          "columns": 8,
+          "gutter": "24px",
+          "margin": "56px",
+          "container_max_width": "624px"
+        },
+        "desktop": {
+          "range": "1025px+",
+          "code": "LG",
+          "columns": 12,
+          "gutter": "32px",
+          "margin": "56px",
+          "container_max_width": "1168px"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+<div
+  class="dropzone"
+  [class.active]="dragging()"
+  (click)="openPicker()"
+  (dragover)="onDragOver($event)"
+  (dragleave)="onDragLeave()"
+  (drop)="onDrop($event)"
+>
+  <input
+    #fileInput
+    type="file"
+    [accept]="accept()"
+    hidden
+    (change)="onFileChange($event)"
+  />
+  <div class="label">
+    @if (uploading()) {
+      Subiendo...
+    } @else if (label()) {
+      {{ label() }}
+    } @else {
+      Arrastra un archivo aqu&iacute; o haz clic para buscar
+    }
+  </div>
+  <div class="hint">
+    @if (accept()) {
+      Aceptados: {{ accept() }}
+    } @else {
+      Cualquier tipo de archivo
+    }
+  </div>
+</div>

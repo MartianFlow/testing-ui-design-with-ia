@@ -1,0 +1,31 @@
+<div class="wrapper">
+  @for (s of steps(); track s.step; let i = $index) {
+    <div class="step">
+      <div class="dot-wrapper">
+        @if (s.active) {
+          <div class="spinner-ring"></div>
+        }
+        <div
+          class="dot"
+          [class.done]="s.done"
+          [class.active]="s.active"
+        >
+          @if (s.done) { &#10003; } @else { {{ s.step }} }
+        </div>
+      </div>
+
+      @if (!isLast(i)) {
+        <div class="line" [class.done]="s.done"></div>
+      }
+
+      @if (s.active) {
+        <div class="active-label">
+          <div class="label-text active-text">{{ s.label }}</div>
+          <div class="processing-hint">Procesando... por favor espera</div>
+        </div>
+      } @else {
+        <div class="label-text" [class.done-text]="s.done">{{ s.label }}</div>
+      }
+    </div>
+  }
+</div>

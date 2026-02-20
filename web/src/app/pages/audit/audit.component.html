@@ -1,0 +1,72 @@
+<div class="page">
+  <div class="title">Ejecutar Testing</div>
+
+  <!-- Config -->
+  <div class="card">
+    <div class="field">
+      <label class="label">URL Destino (dejar vac&iacute;o para navegaci&oacute;n manual)</label>
+      <input
+        type="text"
+        placeholder="https://tu-app.com/pagina"
+        [value]="targetUrl()"
+        (input)="targetUrl.set($any($event.target).value)"
+        [disabled]="sseActive()"
+        class="full-width"
+      />
+    </div>
+
+    <div class="button-row">
+      @if (canStart()) {
+        <button class="btn btn-start" (click)="startAudit()">Iniciar Test UI</button>
+      }
+      @if (state() === 'waiting-navigation') {
+        <button class="btn btn-continue" (click)="continueAudit()">Continuar (P&aacute;gina Lista)</button>
+      }
+      @if (sseActive()) {
+        <button class="btn btn-abort" (click)="abortAudit()">Cancelar</button>
+      }
+    </div>
+  </div>
+
+  <!-- Progress -->
+  @if (currentStep() > 0) {
+    <div class="card">
+      <app-progress-stepper
+        [currentStep]="currentStep()"
+        [totalSteps]="10"
+        [labels]="stepLabels"
+        [completed]="state() === 'completed'"
+      />
+    </div>
+  }
+
+  <!-- Result -->
+  @if (state() === 'completed' && resultData(); as result) {
+    <div class="result">
+      <div class="result-title">Tests Completados Exitosamente</div>
+      <div class="result-meta">
+        Reporte: <strong>{{ result.pdfName }}</strong> (modo {{ result.mode }})
+      </div>
+      <a [href]="getReportUrl(result.pdfName)" target="_blank" rel="noreferrer" class="result-link">
+        Abrir Reporte PDF
+      </a>
+    </div>
+  }
+
+  <!-- Error -->
+  @if (state() === 'error' && errorMsg()) {
+    <div class="error">{{ errorMsg() }}</div>
+  }
+
+  <!-- Logs -->
+  @if (logs().length > 0) {
+    <div class="card logs-card">
+      <div class="logs-title">Registro</div>
+      <div class="logs">
+        @for (log of logs(); track $index) {
+          <div>{{ log }}</div>
+        }
+      </div>
+    </div>
+  }
+</div>

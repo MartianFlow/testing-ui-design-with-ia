@@ -1,0 +1,34 @@
+<div class="page">
+  <div class="title">Configuraci&oacute;n</div>
+  <div class="card">
+    <div class="field">
+      <label class="label">Motor de IA</label>
+      <select [value]="engine()" (change)="engine.set($any($event.target).value)">
+        <option value="openai">OpenAI (GPT-4o)</option>
+        <option value="gemini">Gemini (2.0 Flash)</option>
+      </select>
+      <div class="key-status">
+        <span [class.pass]="hasOpenai()" [class.fail]="!hasOpenai()">&#9679;</span>
+        Clave OpenAI {{ hasOpenai() ? 'configurada' : 'no encontrada' }}
+        &nbsp;&middot;&nbsp;
+        <span [class.pass]="hasGemini()" [class.fail]="!hasGemini()">&#9679;</span>
+        Clave Gemini {{ hasGemini() ? 'configurada' : 'no encontrada' }}
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="label">Modo de Comparaci&oacute;n</label>
+      <select [value]="mode()" (change)="mode.set($any($event.target).value)">
+        <option value="figma">Figma (Dual: Figma + Design System)</option>
+        <option value="design-system">Design System (Solo tokens)</option>
+        <option value="visual">Visual (Diff de p&iacute;xeles + visi&oacute;n IA)</option>
+      </select>
+    </div>
+
+    <button class="btn" (click)="save()">Guardar Cambios</button>
+
+    @if (saved()) {
+      <div class="success">Configuraci&oacute;n guardada</div>
+    }
+  </div>
+</div>

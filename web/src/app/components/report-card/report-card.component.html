@@ -1,0 +1,16 @@
+<div class="card">
+  <div class="header">
+    <div class="name">{{ name() }}</div>
+    <span class="badge" [style.background]="modeColor + '22'" [style.color]="modeColor">
+      {{ mode() }}
+    </span>
+  </div>
+  <div class="meta">
+    {{ formatSize(size()) }} &middot; {{ engine().toUpperCase() }} &middot; {{ modified() | date:'short' }}
+  </div>
+  <div class="actions">
+    <button class="btn btn-primary" (click)="view.emit()">Ver</button>
+    <button class="btn" (click)="download.emit()">Descargar</button>
+    <button class="btn btn-danger" (click)="delete.emit()">Eliminar</button>
+  </div>
+</div>

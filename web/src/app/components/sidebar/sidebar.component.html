@@ -1,0 +1,12 @@
+<nav class="sidebar">
+  @for (item of navItems; track item.id) {
+    <a
+      class="nav-item"
+      [routerLink]="item.route"
+      routerLinkActive="active"
+    >
+      <span class="icon">{{ item.icon }}</span>
+      {{ item.label }}
+    </a>
+  }
+</nav>
