@@ -10,8 +10,8 @@ build/
 out/
 output/
 
-# Test reports and artifacts
-reports/
+# Test reports and artifacts (only root-level)
+/reports/
 test-results/
 playwright-report/
 blob-report/

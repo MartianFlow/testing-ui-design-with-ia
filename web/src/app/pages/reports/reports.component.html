@@ -1,0 +1,33 @@
+<div class="page">
+  <div class="title">Reportes</div>
+
+  @if (reports().length === 0) {
+    <div class="empty">A&uacute;n no hay reportes. Ejecuta un testing para generar uno.</div>
+  } @else {
+    <div class="grid">
+      @for (r of reports(); track r.name) {
+        <app-report-card
+          [name]="r.name"
+          [size]="r.size"
+          [modified]="r.modified"
+          [mode]="r.mode"
+          [engine]="r.engine"
+          (view)="viewReport(r.name)"
+          (download)="downloadReport(r.name)"
+          (delete)="deleteReport(r.name)"
+        />
+      }
+    </div>
+  }
+
+  <!-- PDF Viewer Overlay -->
+  @if (viewing(); as name) {
+    <div class="viewer">
+      <div class="viewer-bar">
+        <span class="viewer-title">{{ name }}</span>
+        <button class="close-btn" (click)="closeViewer()">Cerrar</button>
+      </div>
+      <iframe [src]="viewingUrl()" class="viewer-frame" title="Visor de PDF"></iframe>
+    </div>
+  }
+</div>
